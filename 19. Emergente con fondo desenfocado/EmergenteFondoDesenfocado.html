@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Emergente con fondo desenfocado</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<!-- Main content -->
+		<div class="main-content">
+			<h1>Modal con Fondo Desenfocado</h1>
+			<p>Haz clic en el botón para abrir el modal</p>
+			<button id="openModal" class="btn-open">Abrir Modal</button>
+		</div>
+
+		<!-- Blurred background overlay -->
+		<div id="modalOverlay" class="modal-overlay"></div>
+
+		<!-- Modal -->
+		<div id="modal" class="modal">
+			<div class="modal-content">
+				<span id="closeModal" class="close-btn">&times;</span>
+				<h2>Título del Modal</h2>
+				<p>Este es un ejemplo de un modal con fondo desenfocado (blur).</p>
+				<p>
+					El fondo detrás del modal está desenfocado para dar énfasis al
+					contenido.
+				</p>
+				<button id="closeModalBtn" class="btn-close">Cerrar</button>
+			</div>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>

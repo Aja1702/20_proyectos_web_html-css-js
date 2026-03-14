@@ -1,0 +1,130 @@
+/* RelojAnalogico.css */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: pink;
+    font-family: 'Courier New', Courier, monospace;
+    height: 100vh;
+    display: flex;;
+    justify-content: center;
+    align-items: center;
+}
+
+img {
+    width: 60px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 60px; /* Ajusta la posición vertical según necesitación */
+    z-index: 2; /* Asegura que la imagen esté sobre el reloj */
+    box-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+.reloj {
+    position: relative;
+    background-color: white;
+    height: 350px;
+    width: 350px;
+    border-radius: 50%;
+    border: 5px solid darkgray;
+    box-shadow: 1px 1px 4px  rgba(0, 0, 0, 0.7);
+}
+
+.numeros div {
+    position: absolute;
+    top: 50%;      /* ✅ CENTRO */
+    left: 50%;     /* ✅ CENTRO */
+    font-size: 27px;
+    font-weight: bold;
+    color: darkgray;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+    transform-origin: 0% 0%; /* Punto de origen para la rotación y traslación */
+}
+
+.numeros .numero1 {
+    transform: translate(-50%, -50%) rotate(30deg)   translate(0, -160px) rotate(-30deg); 
+}
+.numeros .numero2 { 
+    transform: translate(-50%, -50%) rotate(60deg)   translate(0, -160px) rotate(-60deg); 
+}
+.numeros .numero3 {
+     transform: translate(-50%, -50%) rotate(90deg)   translate(0, -160px) rotate(-90deg); 
+}    
+.numeros .numero4 { 
+    transform: translate(-50%, -50%) rotate(120deg)  translate(0, -160px) rotate(-120deg); 
+}
+.numeros .numero5 { 
+    transform: translate(-50%, -50%) rotate(150deg)  translate(0, -160px) rotate(-150deg); 
+}
+.numeros .numero6 { 
+    transform: translate(-50%, -50%) rotate(180deg)  translate(0, -160px) rotate(-180deg); 
+}
+.numeros .numero7 {
+    transform: translate(-50%, -50%) rotate(210deg)  translate(0, -160px) rotate(-210deg); 
+}
+.numeros .numero8 { 
+    transform: translate(-50%, -50%) rotate(240deg)  translate(0, -160px) rotate(-240deg); 
+}
+.numeros .numero9 {
+    transform: translate(-50%, -50%) rotate(270deg)  translate(0, -160px) rotate(-270deg); 
+}
+.numeros .numero10 { 
+    transform: translate(-50%, -50%) rotate(300deg)  translate(0, -160px) rotate(-300deg); 
+}
+.numeros .numero11 { 
+    transform: translate(-50%, -50%) rotate(330deg)  translate(0, -160px) rotate(-330deg); 
+}
+.numeros .numero12 { 
+    transform: translate(-50%, -50%) rotate(360deg)  translate(0, -160px) rotate(-360deg); 
+}
+
+.flechas {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+.flechas::before {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    background-color: pink;
+    border-radius: 50%;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+    z-index: 4;
+}
+
+.flechas div {
+    background-color: rgb(97, 0, 0);
+    width: 7px;
+    position: absolute;
+    height: 140px;
+    transform-origin: bottom center; /* Punto de origen para la rotación */
+    bottom: 50%;
+    z-index: 3;
+    border-radius: 50% 50% 0 0;
+    box-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+}
+
+ .flechas .hora {
+    height: 100px;
+    transform: rotate(30deg);
+    width: 7px;
+    background-color: black;
+}
+.flechas .minuto {
+    height: 130px;
+    transform: rotate(90deg);
+    width: 5px;
+    background-color: red;
+}
+.flechas .segundo {
+    height: 160px;
+    transform: rotate(180deg);
+    width: 3px;
+    background-color: orange;
+}

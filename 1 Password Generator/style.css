@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    margin: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.password-container {
+    background-color: pink;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    width: 500px;
+}
+.input-container {
+    border: solid 2px #000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+.input {
+    border: none;
+    background-color: transparent;
+    outline: none;
+    font-size: 24px;
+    letter-spacing: 3px;
+    width: 80%;
+}
+input::placeholder {
+    letter-spacing: 0;
+}
+.fa-copy {
+    cursor: pointer;
+    font-size: 24px;
+    opacity: .3;
+}
+.fa-copy:hover {
+    opacity: .7;
+}
+
+.btn {
+    margin: 10px 0;
+    padding: 10px 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #000;
+    color: #fff;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: green;
+}
+.btn:active {
+    transform: scale(0.95);
+}
+.alert-container {
+    position: fixed;
+    width: 400px;
+    height: 60px;
+    bottom: 90px;
+    background-color: lightgreen;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    transition: bottom 0.3s ease;
+}
+.alert-container.active {
+    bottom: -90px;
+}

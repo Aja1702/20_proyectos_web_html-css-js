@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Calculadora de Edad</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="container">
+			<h1>Calculadora de Edad</h1>
+			<p class="subtitle">Descubre cuánto tiempo has estado viviendo</p>
+
+			<div class="input-group">
+				<div class="input-field">
+					<label for="day">Día</label>
+					<input type="number" id="day" placeholder="DD" min="1" max="31" />
+				</div>
+
+				<div class="input-field">
+					<label for="month">Mes</label>
+					<input type="number" id="month" placeholder="MM" min="1" max="12" />
+				</div>
+
+				<div class="input-field">
+					<label for="year">Año</label>
+					<input
+						type="number"
+						id="year"
+						placeholder="AAAA"
+						min="1900"
+						max="2099"
+					/>
+				</div>
+			</div>
+
+			<button id="calculateBtn">Calcular Edad</button>
+
+			<div id="result" class="result-container">
+				<div class="result-item">
+					<span class="result-value" id="years">0</span>
+					<span class="result-label">Años</span>
+				</div>
+				<div class="result-item">
+					<span class="result-value" id="months">0</span>
+					<span class="result-label">Meses</span>
+				</div>
+				<div class="result-item">
+					<span class="result-value" id="days">0</span>
+					<span class="result-label">Días</span>
+				</div>
+				<div class="result-item">
+					<span class="result-value" id="hours">0</span>
+					<span class="result-label">Horas</span>
+				</div>
+				<div class="result-item">
+					<span class="result-value" id="minutes">0</span>
+					<span class="result-label">Minutos</span>
+				</div>
+				<div class="result-item">
+					<span class="result-value" id="seconds">0</span>
+					<span class="result-label">Segundos</span>
+				</div>
+			</div>
+		</div>
+
+		<script src="script.js"></script>
+	</body>
+</html>

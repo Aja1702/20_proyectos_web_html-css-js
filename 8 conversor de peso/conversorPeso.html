@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Conversor de Peso</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<div class="container">
+			<h1>Conversor de Peso</h1>
+
+			<div class="weight-container">
+				<label for="weight-first">Libras (lbs):</label>
+				<input
+					type="number"
+					id="weight-first"
+					placeholder="Ingrese peso en libras"
+					min="0"
+				/>
+			</div>
+
+			<div class="weight-container">
+				<label for="weight-second">Kilogramos (kg):</label>
+				<input
+					type="number"
+					id="weight-second"
+					placeholder="Ingrese peso en kilogramos"
+					min="0"
+				/>
+			</div>
+
+			<p class="conversion-rate" id="conversion-rate">1 lb = 0.453592 kg</p>
+		</div>
+		<script src="dinamics.js"></script>
+	</body>
+</html>

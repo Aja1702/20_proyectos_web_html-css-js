@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Indice de masa corporal</title>
+    <link rel="stylesheet" href="imc.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="heading">Calculadora de Indice de Masa Corporal (IMC)</h1>
+        tu peso (kg): 
+        <input type="number" class="input" id="peso" value="51" placeholder="Introduce los kilogramos"><br><br>
+        tu altura (cm): 
+        <input type="number" class="input" id="altura" value="163" placeholder="Introduce la altura en centímetros"><br><br>
+
+        <button class="btn" id="btn">Calcular IMC</button>
+        <input type="text" class="input" id="result" placeholder="Tu IMC aparecerá aquí" readonly disabled>
+        <h4 class="info-text">
+            Condicion del peso:
+            <span id="CondicionPeso">
+            </span>
+        </h4>
+    </div>
+    <script src="imc.js"></script>
+</body>
+</html>
